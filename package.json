@@ -1,0 +1,46 @@
+{
+	"name": "command-probe",
+	"displayName": "Command Probe",
+	"description": "Discover all available VS Code / Antigravity commands",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.85.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"main": "./out/extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "commandProbe.listAll",
+				"title": "Command Probe: List All Commands"
+			},
+			{
+				"command": "commandProbe.listAntigravity",
+				"title": "Command Probe: List Antigravity Commands"
+			},
+			{
+				"command": "commandProbe.listChat",
+				"title": "Command Probe: List Chat Commands"
+			},
+			{
+				"command": "commandProbe.testChatSend",
+				"title": "Command Probe: Test Chat Send"
+			}
+		]
+	},
+	"scripts": {
+		"compile": "tsc -p ./",
+		"watch": "tsc -watch -p ./",
+		"package": "vsce package"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.85.0",
+		"@types/node": "^20.0.0",
+		"typescript": "^5.3.0"
+	}
+}
